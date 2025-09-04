@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: bender_description
+    relative_path: urdf/bender.xacro
+  srdf:
+    relative_path: config/bender.srdf
+  package_settings:
+    author_name: fer
+    author_email: fersanmartin2001@gmail.com
+    generated_timestamp: 1743433835
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

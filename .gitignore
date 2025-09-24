@@ -1,3 +1,20 @@
-/build
-/install
-/log
+# ROS 2 / colcon / CMake
+build/
+install/
+log/
+.colcon/
+CMakeFiles/
+CMakeCache.txt
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info
+
+# Entornos
+.venv/
+venv/
+
+# IDEs
+.vscode/
+.idea/
